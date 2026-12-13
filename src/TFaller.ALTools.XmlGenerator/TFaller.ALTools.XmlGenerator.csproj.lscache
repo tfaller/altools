@@ -1,4 +1,4 @@
-version=2.2
+version=2.4
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
@@ -16,6 +16,9 @@ lastDtbSucceeded
 AssemblyName=TFaller.ALTools.XmlGenerator
 BaseIntermediateOutputPath=obj/
 BaseOutputPath=bin/
+DebugSymbols=true
+HotReloadBrowserToolsEnabled=false
+Optimize=false
 OutputType=Exe
 ProjectAssetsFile=<PATH>obj/project.assets.json
 RootNamespace=TFaller.ALTools.XmlGenerator
@@ -59,9 +62,6 @@ src/
  IGenerator.cs
  Program.cs
 
-[frameworkPacks]
-Microsoft.NETCore.App.Ref
-
 [analyzerReferences]
 <NETSDK>/Sdks/Microsoft.NET.Sdk/analyzers/
  Microsoft.CodeAnalysis.CSharp.NetAnalyzers.dll
@@ -89,6 +89,7 @@ primary
 TargetFramework=net10.0
 
 [properties]
+IntermediateOutputPath=obj/Debug/net10.0/
 MaxSupportedLangVersion=14.0
 TargetFramework=net10.0
 TargetFrameworkVersion=v10.0
@@ -109,6 +110,19 @@ obj/Debug/net10.0/
  .NETCoreApp,Version=v10.0.AssemblyAttributes.cs
  TFaller.ALTools.XmlGenerator.AssemblyInfo.cs
 
+[frameworkPacks]
+Microsoft.NETCore.App.Ref
+
+[frameworkAnalyzerReferences]
+interceptorsNamespaces=Microsoft.Extensions.Validation.Generated
+frameworkPacks=Microsoft.NETCore.App.Ref
+Microsoft.NETCore.App.Ref/Microsoft.Interop.ComInterfaceGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.JavaScript.JSImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.LibraryImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.Json.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
+
 [metadataReferences]
 ../TFaller.ALTools.Transformation/obj/Debug/net10.0/ref/TFaller.ALTools.Transformation.dll
 <NUGET>/
@@ -128,6 +142,7 @@ language=C#
 TargetFramework=net8.0
 
 [properties]
+IntermediateOutputPath=obj/Debug/net8.0/
 MaxSupportedLangVersion=12.0
 TargetFramework=net8.0
 TargetFrameworkVersion=v8.0
@@ -146,6 +161,18 @@ TemporaryDependencyNodeTargetIdentifier=net8.0
 obj/Debug/net8.0/
  .NETCoreApp,Version=v8.0.AssemblyAttributes.cs
  TFaller.ALTools.XmlGenerator.AssemblyInfo.cs
+
+[frameworkPacks]
+Microsoft.NETCore.App.Ref
+
+[frameworkAnalyzerReferences]
+interceptorsNamespaces=
+frameworkPacks=Microsoft.NETCore.App.Ref
+Microsoft.NETCore.App.Ref/Microsoft.Interop.ComInterfaceGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.JavaScript.JSImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.LibraryImportGenerator.dll
+Microsoft.NETCore.App.Ref/Microsoft.Interop.SourceGeneration.dll
+Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
 
 [metadataReferences]
 ../TFaller.ALTools.Transformation/obj/Debug/net8.0/ref/TFaller.ALTools.Transformation.dll
