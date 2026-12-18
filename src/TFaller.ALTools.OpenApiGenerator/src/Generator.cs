@@ -405,6 +405,7 @@ public class Generator
                 begin
                     J.Get(Index, T);
                     V := T.AsValue().As{type}();
+                    V := V;
                 end;
             ");
         }
