@@ -1,4 +1,4 @@
-version=2.4
+version=2.5
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
@@ -181,13 +181,13 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
  system.collections.immutable/10.0.12/lib/net8.0/System.Collections.Immutable.dll
  system.commandline/2.0.12/lib/net8.0/System.CommandLine.dll
  system.io.packaging/10.0.12/lib/net8.0/System.IO.Packaging.dll
- system.io.pipelines/10.0.12/lib/net8.0/System.IO.Pipelines.dll
+ system.io.pipelines/10.0.16/lib/net8.0/System.IO.Pipelines.dll
  system.reflection.metadata/10.0.12/lib/net8.0/System.Reflection.Metadata.dll
- system.text.encodings.web/10.0.12/lib/net8.0/System.Text.Encodings.Web.dll
- system.text.json/10.0.12/lib/net8.0/System.Text.Json.dll
+ system.text.encodings.web/10.0.16/lib/net8.0/System.Text.Encodings.Web.dll
+ system.text.json/10.0.16/lib/net8.0/System.Text.Json.dll
 
 [analyzerReferences]
-<NUGET>/system.text.json/10.0.12/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll
+<NUGET>/system.text.json/10.0.16/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll
 
 [analyzerConfigFiles]
 obj/Debug/net8.0/TFaller.ALTools.XmlGenerator.GeneratedMSBuildEditorConfig.editorconfig

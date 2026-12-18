@@ -217,10 +217,10 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
  system.collections.immutable/10.0.12/lib/net8.0/System.Collections.Immutable.dll
  system.commandline/2.0.12/lib/net8.0/System.CommandLine.dll
  system.io.packaging/10.0.12/lib/net8.0/System.IO.Packaging.dll
- system.io.pipelines/10.0.12/lib/net8.0/System.IO.Pipelines.dll
+ system.io.pipelines/10.0.16/lib/net8.0/System.IO.Pipelines.dll
  system.reflection.metadata/10.0.12/lib/net8.0/System.Reflection.Metadata.dll
- system.text.encodings.web/10.0.12/lib/net8.0/System.Text.Encodings.Web.dll
- system.text.json/10.0.12/lib/net8.0/System.Text.Json.dll
+ system.text.encodings.web/10.0.16/lib/net8.0/System.Text.Encodings.Web.dll
+ system.text.json/10.0.16/lib/net8.0/System.Text.Json.dll
  xunit.abstractions/2.0.3/lib/netstandard2.0/xunit.abstractions.dll
  xunit.assert/2.9.3/lib/net6.0/xunit.assert.dll
  xunit.extensibility.core/2.9.3/lib/netstandard1.1/xunit.core.dll
@@ -228,7 +228,7 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
 
 [analyzerReferences]
 <NUGET>/
- system.text.json/10.0.12/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll
+ system.text.json/10.0.16/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll
  xunit.analyzers/1.18.0/analyzers/dotnet/cs/
   xunit.analyzers.dll
   xunit.analyzers.fixes.dll
