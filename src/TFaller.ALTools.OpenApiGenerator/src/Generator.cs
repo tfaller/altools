@@ -301,7 +301,12 @@ public class Generator
 
         return items.Type switch
         {
-            JsonSchemaType.String => "Text",
+            JsonSchemaType.String => items.Format switch
+            {
+                "date" => "Date",
+                "date-time" => "DateTime",
+                _ => "Text",
+            },
             JsonSchemaType.Object => ALObjectName(((OpenApiSchemaReference)items).Reference.Id!),
             _ => throw new ArgumentException(string.Format("schame has unsupporetd typ {0}", schema.Items.Type)),
         };
