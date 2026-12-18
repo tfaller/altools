@@ -104,7 +104,8 @@ public class ActionGenerate
 
         var symbolGen = new Generator
         {
-            GenerateValidate = definition.GenerateValidate
+            GenerateValidate = definition.GenerateValidate,
+            GenerateValidatePerProp = definition.GenerateValidatePerProp
         };
         symbolGen.AddComponents(document.Components ?? throw new InvalidOperationException("no components found"));
 

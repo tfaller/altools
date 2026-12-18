@@ -73,4 +73,7 @@ public class Definition
 
     [JsonPropertyName("generateValidate")]
     public bool GenerateValidate { get; set; } = false;
+
+    [JsonPropertyName("generateValidatePerProp")]
+    public bool GenerateValidatePerProp { get; set; } = true;
 }

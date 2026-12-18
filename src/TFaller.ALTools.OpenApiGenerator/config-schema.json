@@ -26,6 +26,11 @@
                     "generateValidate": {
                         "type": "boolean",
                         "description": "If true, the generator will create a validation function for the schema."
+                    },
+                    "generateValidatePerProp": {
+                        "type": "boolean",
+                        "default": true,
+                        "description": "Only relevant if generateValidate is true. If false, the per-property validate procedures are generated as local procedures. Default: true."
                     }
                 },
                 "required": [

@@ -90,7 +90,7 @@ public class GeneratorPrimitive(Generator generator) : IGenerator
         var type = GetALTypeDefintionBySchema(schema);
 
         code.AppendLine($@"
-            procedure {Formatter.CombineIdentifiers("Validate", alName)}(Path: Text): Text
+            {_generator.ValidatePropModifier}procedure {Formatter.CombineIdentifiers("Validate", alName)}(Path: Text): Text
             var Token: JsonToken;
             begin
         ");
@@ -149,6 +149,14 @@ public class GeneratorPrimitive(Generator generator) : IGenerator
                         exit(Path + '.{name} length is less than {schema.MinLength.Value}');
                 ");
             }
+        }
+
+        if (!_generator.GenerateValidatePerProp)
+        {
+            // Supress unused variable warning for Path.
+            // For some validation code it might not be used.
+            // We use this, because it is less code than pragma and because pragma is not supported in older AL versions.
+            code.AppendLine("Path := Path;");
         }
 
         code.AppendLine($@"end;");

@@ -28,7 +28,7 @@ public class GeneratorComplex(Generator generator) : IGenerator
 
         if (_generator.GenerateValidate)
         {
-            CreateValidateCode(code, name, alName, type, schema, required);
+            CreateValidateCode(code, name, alName, type, schema, required, _generator.ValidatePropModifier);
             status |= GenerationStatus.Validate;
         }
 
@@ -66,10 +66,10 @@ public class GeneratorComplex(Generator generator) : IGenerator
         ");
     }
 
-    public static void CreateValidateCode(StringBuilder code, string name, string alName, string type, IOpenApiSchema schema, bool required)
+    public static void CreateValidateCode(StringBuilder code, string name, string alName, string type, IOpenApiSchema schema, bool required, string modifier = "")
     {
         code.AppendLine($@"
-            procedure {Formatter.CombineIdentifiers("Validate", alName)}(Path: Text) Error: Text
+            {modifier}procedure {Formatter.CombineIdentifiers("Validate", alName)}(Path: Text) Error: Text
             var 
                 Obj: Codeunit {type};
                 Token: JsonToken;

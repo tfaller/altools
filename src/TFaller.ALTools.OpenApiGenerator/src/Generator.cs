@@ -24,6 +24,13 @@ public class Generator
 
     public bool GenerateValidate { get; set; }
 
+    /// <summary>
+    /// If false, the per-property validate procedures are generated as local procedures.
+    /// </summary>
+    public bool GenerateValidatePerProp { get; set; } = true;
+
+    public string ValidatePropModifier => GenerateValidatePerProp ? "" : "local ";
+
     public Generator()
     {
         _generators = [
