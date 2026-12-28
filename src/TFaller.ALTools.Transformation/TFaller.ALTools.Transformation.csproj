@@ -9,6 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- needed by Microsoft.Dynamics.Nav.Deployment for its token cache on non Windows systems -->
+    <PackageReference Include="Microsoft.AspNetCore.DataProtection.Extensions" />
     <PackageReference Include="System.IO.Packaging" />
 
     <Reference Include="Microsoft.Dynamics.Nav.AL.Common" Condition="$(UseLocalDLLs)">

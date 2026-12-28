@@ -128,12 +128,32 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
  TFaller.ALTools.Transformation/obj/Debug/net10.0/ref/TFaller.ALTools.Transformation.dll
  TFaller.ALTools.XmlGenerator/obj/Debug/net10.0/ref/TFaller.ALTools.XmlGenerator.dll
 <NUGET>/
+ microsoft.aspnetcore.cryptography.internal/10.0.16/lib/net10.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+ microsoft.aspnetcore.dataprotection.abstractions/10.0.16/lib/net10.0/Microsoft.AspNetCore.DataProtection.Abstractions.dll
+ microsoft.aspnetcore.dataprotection.extensions/10.0.16/lib/net10.0/Microsoft.AspNetCore.DataProtection.Extensions.dll
+ microsoft.aspnetcore.dataprotection/10.0.16/lib/net10.0/Microsoft.AspNetCore.DataProtection.dll
  microsoft.dynamics.businesscentral.development.tools/18.0.43.1464/tools/net10.0/any/Microsoft.Dynamics.Nav.CodeAnalysis.dll
+ microsoft.extensions.configuration.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.Configuration.Abstractions.dll
+ microsoft.extensions.dependencyinjection.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+ microsoft.extensions.dependencyinjection/10.0.16/lib/net10.0/Microsoft.Extensions.DependencyInjection.dll
+ microsoft.extensions.diagnostics.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
+ microsoft.extensions.fileproviders.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+ microsoft.extensions.hosting.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.Hosting.Abstractions.dll
+ microsoft.extensions.logging.abstractions/10.0.16/lib/net10.0/Microsoft.Extensions.Logging.Abstractions.dll
+ microsoft.extensions.options/10.0.16/lib/net10.0/Microsoft.Extensions.Options.dll
+ microsoft.extensions.primitives/10.0.16/lib/net10.0/Microsoft.Extensions.Primitives.dll
  microsoft.openapi.yamlreader/3.10.2/lib/net8.0/Microsoft.OpenApi.YamlReader.dll
  microsoft.openapi/3.10.2/lib/net8.0/Microsoft.OpenApi.dll
  sharpyaml/2.1.5/lib/netstandard2.0/SharpYaml.dll
  system.commandline/2.0.12/lib/net8.0/System.CommandLine.dll
  system.io.packaging/10.0.12/lib/net10.0/System.IO.Packaging.dll
+ system.security.cryptography.pkcs/10.0.16/lib/net10.0/System.Security.Cryptography.Pkcs.dll
+ system.security.cryptography.xml/10.0.16/lib/net10.0/System.Security.Cryptography.Xml.dll
+
+[analyzerReferences]
+<NUGET>/
+ microsoft.extensions.logging.abstractions/10.0.16/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll
+ microsoft.extensions.options/10.0.16/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Options.SourceGeneration.dll
 
 [analyzerConfigFiles]
 obj/Debug/net10.0/TFaller.ALTools.Cli.GeneratedMSBuildEditorConfig.editorconfig
@@ -186,20 +206,41 @@ Microsoft.NETCore.App.Ref/System.Text.RegularExpressions.Generator.dll
  TFaller.ALTools.Transformation/obj/Debug/net8.0/ref/TFaller.ALTools.Transformation.dll
  TFaller.ALTools.XmlGenerator/obj/Debug/net8.0/ref/TFaller.ALTools.XmlGenerator.dll
 <NUGET>/
+ microsoft.aspnetcore.cryptography.internal/10.0.16/lib/netstandard2.0/Microsoft.AspNetCore.Cryptography.Internal.dll
+ microsoft.aspnetcore.dataprotection.abstractions/10.0.16/lib/netstandard2.0/Microsoft.AspNetCore.DataProtection.Abstractions.dll
+ microsoft.aspnetcore.dataprotection.extensions/10.0.16/lib/netstandard2.0/Microsoft.AspNetCore.DataProtection.Extensions.dll
+ microsoft.aspnetcore.dataprotection/10.0.16/lib/netstandard2.0/Microsoft.AspNetCore.DataProtection.dll
+ microsoft.bcl.cryptography/10.0.16/lib/net8.0/Microsoft.Bcl.Cryptography.dll
  microsoft.dynamics.businesscentral.development.tools/18.0.43.1464/tools/net8.0/any/Microsoft.Dynamics.Nav.CodeAnalysis.dll
+ microsoft.extensions.configuration.abstractions/10.0.16/lib/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+ microsoft.extensions.dependencyinjection.abstractions/10.0.16/lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+ microsoft.extensions.dependencyinjection/10.0.16/lib/net8.0/Microsoft.Extensions.DependencyInjection.dll
+ microsoft.extensions.diagnostics.abstractions/10.0.16/lib/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll
+ microsoft.extensions.fileproviders.abstractions/10.0.16/lib/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll
+ microsoft.extensions.hosting.abstractions/10.0.16/lib/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll
+ microsoft.extensions.logging.abstractions/10.0.16/lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+ microsoft.extensions.options/10.0.16/lib/net8.0/Microsoft.Extensions.Options.dll
+ microsoft.extensions.primitives/10.0.16/lib/net8.0/Microsoft.Extensions.Primitives.dll
  microsoft.openapi.yamlreader/3.10.2/lib/net8.0/Microsoft.OpenApi.YamlReader.dll
  microsoft.openapi/3.10.2/lib/net8.0/Microsoft.OpenApi.dll
  sharpyaml/2.1.5/lib/netstandard2.0/SharpYaml.dll
  system.collections.immutable/10.0.12/lib/net8.0/System.Collections.Immutable.dll
  system.commandline/2.0.12/lib/net8.0/System.CommandLine.dll
+ system.diagnostics.diagnosticsource/10.0.16/lib/net8.0/System.Diagnostics.DiagnosticSource.dll
+ system.formats.asn1/10.0.16/lib/net8.0/System.Formats.Asn1.dll
  system.io.packaging/10.0.12/lib/net8.0/System.IO.Packaging.dll
  system.io.pipelines/10.0.16/lib/net8.0/System.IO.Pipelines.dll
  system.reflection.metadata/10.0.12/lib/net8.0/System.Reflection.Metadata.dll
+ system.security.cryptography.pkcs/10.0.16/lib/net8.0/System.Security.Cryptography.Pkcs.dll
+ system.security.cryptography.xml/10.0.16/lib/net8.0/System.Security.Cryptography.Xml.dll
  system.text.encodings.web/10.0.16/lib/net8.0/System.Text.Encodings.Web.dll
  system.text.json/10.0.16/lib/net8.0/System.Text.Json.dll
 
 [analyzerReferences]
-<NUGET>/system.text.json/10.0.16/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll
+<NUGET>/
+ microsoft.extensions.logging.abstractions/10.0.16/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Logging.Generators.dll
+ microsoft.extensions.options/10.0.16/analyzers/dotnet/roslyn4.4/cs/Microsoft.Extensions.Options.SourceGeneration.dll
+ system.text.json/10.0.16/analyzers/dotnet/roslyn4.4/cs/System.Text.Json.SourceGeneration.dll
 
 [analyzerConfigFiles]
 obj/Debug/net8.0/TFaller.ALTools.Cli.GeneratedMSBuildEditorConfig.editorconfig

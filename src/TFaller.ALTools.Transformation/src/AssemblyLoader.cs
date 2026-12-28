@@ -23,8 +23,15 @@ public static class AssemblyLoader
         "Microsoft.Dynamics.Nav.EditorServices.Protocol",
         // "external" dependencies also provided by the AL extension
         "Microsoft.ApplicationInsights",
+        "Microsoft.Identity.Client",
+        "Microsoft.Identity.Client.Extensions.Msal",
+        "Microsoft.IdentityModel.Abstractions",
+        "Microsoft.IdentityModel.JsonWebTokens",
+        "Microsoft.IdentityModel.Logging",
+        "Microsoft.IdentityModel.Tokens",
         "Mono.Cecil",
         "Newtonsoft.Json",
+        "System.Security.Cryptography.ProtectedData",
     ];
 
     /// <summary>

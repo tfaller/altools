@@ -10,7 +10,17 @@ public static class DownloadSymbols
     {
         if (args.Length < 1)
         {
-            Console.Error.WriteLine("Usage: download-symbols <workspace-path> --url <connection-url>");
+            Console.Error.WriteLine("""
+                Usage: download-symbols <workspace-path> --url <connection-url>
+
+                OnPrem: https://<user>:<password>@<server>:<port>/<instance>[?tenant=<tenant>&validateServerCertificate=<true|false>]
+                Cloud:  https://businesscentral.dynamics.com/<tenant>/<environment>?environmentType=<Sandbox|Production>[&useInteractiveLogin=<true|false>]
+
+                Cloud environments use the Entra ID device code login, or a browser with useInteractiveLogin=true.
+                For non interactive usage, pass an access token in the environment variable BC_ACCESS_TOKEN.
+                The token can be issued to an Entra app (client credentials). The app needs the application permissions
+                API.ReadWrite.All and app_access, and must be registered in the environment (Microsoft Entra Applications).
+                """);
             return 1;
         }
 
