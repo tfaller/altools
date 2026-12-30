@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Immutable;
+using System.Net.Http;
 using System.Threading.Tasks;
 using System.Web;
 using Microsoft.Dynamics.Nav.Deployment;
@@ -11,13 +12,19 @@ public static class DownloadSymbols
     private const string CloudWebClientHost = "businesscentral.dynamics.com";
     private const string CloudApiHost = "api.businesscentral.dynamics.com";
 
+    /// <summary>
+    /// The deployment assembly uses the access token of this environment variable, instead of asking the user to log in
+    /// </summary>
+    private const string AccessTokenVariable = "BC_ACCESS_TOKEN";
+
     public static async Task DownloadSymbolsAsync(string workspace, string connectionUri)
     {
         var uri = new Uri(connectionUri);
         var options = ConnectionOptionsFromUri(uri);
         var logger = new DownloadSymbolsLogger();
 
-        // Cloud environments authenticate with Entra ID, this is completely handled by the deployment assembly
+        // Cloud environments authenticate with Entra ID, this is handled by the deployment assembly.
+        // Only the login with an Entra app is not supported by it, so we have to provide the access token.
         if (options.IsOnPremise())
         {
             AddOnPremiseCredential(uri, options);
@@ -27,6 +34,13 @@ public static class DownloadSymbols
             // The deployment assembly stores its encryption keys in this folder. If it doesn't exist (e.g. in containers),
             // the current directory would be used instead and the keys are not found again from another directory.
             Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData, Environment.SpecialFolderOption.Create);
+
+            if (EntraAppCredentials.FromUri(uri) is { } credentials)
+            {
+                using var httpClient = new HttpClient();
+                var accessToken = await credentials.RequestAccessTokenAsync(httpClient, options.Tenant!);
+                Environment.SetEnvironmentVariable(AccessTokenVariable, accessToken);
+            }
         }
 
         PackageDownloader downloader = options.EnvironmentType == EnvironmentType.Production

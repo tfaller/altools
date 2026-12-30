@@ -49,6 +49,7 @@ src/
  Deployment/
   DeploymentAssembly.cs
   DownloadSymbols.cs
+  EntraAppCredentials.cs
   NavDevServerPackageDownloader.cs
   NavProductionServerPackageDownloader.cs
   OnPremiseHttpClientFactory.cs

@@ -51,6 +51,7 @@ src/
  Deployment/
   DeploymentAssemblyTest.cs
   DownloadSymbolsTest.cs
+  EntraAppCredentialsTest.cs
  Transformer/
   CommentRule/
    QuerySyncTests.cs
