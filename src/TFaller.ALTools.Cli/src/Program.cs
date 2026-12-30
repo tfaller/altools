@@ -29,9 +29,11 @@ public class Program
             "formatter" => Formatter.WorkspaceFormatter.Format(args[1..]),
             "infer" => InferReferencesCommand.Execute(args[1..]),
             "openapi" => OpenApiGenerator.Program.Main(args[1..]),
+            "pte-publish" => PtePublish.Publish(args[1..]),
+            "pte-status" => PteStatus.Query(args[1..]),
             "xml" => XmlGenerator.Program.Main(args[1..]),
             "workspace-transformation" => WorkspaceTransformation.Transform(args[1..]),
-            _ => throw new ArgumentException($"Unknown command: {args[0]}, please use 'analyzer|openapi|xml|workspace-transformation|infer'"),
+            _ => throw new ArgumentException($"Unknown command: {args[0]}, please use 'analyzer|download-symbols|formatter|infer|openapi|pte-publish|pte-status|xml|workspace-transformation'"),
         });
     }
 }

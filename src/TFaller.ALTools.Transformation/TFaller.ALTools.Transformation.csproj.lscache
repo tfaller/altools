@@ -1,4 +1,4 @@
-version=2.5
+version=2.6
 
 # This file caches language service data to improve the performance of C# Dev Kit.
 # It is not intended for manual editing. It can safely be deleted and will be
@@ -47,6 +47,8 @@ TargetFrameworkIdentifier=.NETCoreApp
 [sourceFiles]
 src/
  Deployment/
+  AdminCenterClient.cs
+  CloudEnvironment.cs
   DeploymentAssembly.cs
   DownloadSymbols.cs
   EntraAppCredentials.cs
@@ -54,6 +56,8 @@ src/
   NavProductionServerPackageDownloader.cs
   OnPremiseHttpClientFactory.cs
   PackageDownloader.cs
+  PteDeployment.cs
+  PteOperation.cs
  Rewriter/
   IConcurrentRewriter.cs
   IReuseableRewriter.cs

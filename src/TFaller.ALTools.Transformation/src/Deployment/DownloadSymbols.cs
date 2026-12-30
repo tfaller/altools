@@ -9,13 +9,10 @@ namespace TFaller.ALTools.Transformation.Deployment;
 
 public static class DownloadSymbols
 {
-    private const string CloudWebClientHost = "businesscentral.dynamics.com";
-    private const string CloudApiHost = "api.businesscentral.dynamics.com";
-
     /// <summary>
     /// The deployment assembly uses the access token of this environment variable, instead of asking the user to log in
     /// </summary>
-    private const string AccessTokenVariable = "BC_ACCESS_TOKEN";
+    internal const string AccessTokenVariable = "BC_ACCESS_TOKEN";
 
     public static async Task DownloadSymbolsAsync(string workspace, string connectionUri)
     {
@@ -66,7 +63,7 @@ public static class DownloadSymbols
 
     public static ConnectionOptions ConnectionOptionsFromUri(Uri uri)
     {
-        return uri.Host is CloudWebClientHost or CloudApiHost
+        return CloudEnvironment.IsCloudUri(uri)
             ? CloudConnectionOptionsFromUri(uri)
             : OnPremiseConnectionOptionsFromUri(uri);
     }
@@ -88,29 +85,14 @@ public static class DownloadSymbols
 
     private static ConnectionOptions CloudConnectionOptionsFromUri(Uri uri)
     {
-        if (uri.UserInfo.Length > 0)
-        {
-            throw new ArgumentException("Cloud environments do not support username and password, remove them from the connection URI");
-        }
-
-        var path = uri.AbsolutePath.Split('/', StringSplitOptions.RemoveEmptyEntries).AsSpan();
-        if (uri.Host == CloudApiHost && path.Length > 0 && path[0] == "v2.0")
-        {
-            path = path[1..];
-        }
-
-        if (path.Length != 2)
-        {
-            throw new ArgumentException($"Cloud connection URI must have the format https://{CloudWebClientHost}/<tenant>/<environment>?environmentType=<Sandbox|Production>");
-        }
-
+        var environment = CloudEnvironment.FromUri(uri);
         var queryParams = HttpUtility.ParseQueryString(uri.Query);
 
         return new ConnectionOptions
         {
             Authentication = AuthenticationMethod.AAD,
-            Tenant = Uri.UnescapeDataString(path[0]),
-            EnvironmentName = Uri.UnescapeDataString(path[1]),
+            Tenant = environment.Tenant,
+            EnvironmentName = environment.Name,
             EnvironmentType = CloudEnvironmentType(queryParams["environmentType"]),
             UseInteractiveLogin = queryParams["useInteractiveLogin"]?.ToLower() == "true",
         };
